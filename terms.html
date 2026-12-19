@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Terms &amp; Conditions — RelayPC</title>
+<meta name="description" content="The terms that apply when you download and use RelayPC for Windows 11.">
+<link rel="icon" href="img/app-icon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Literata:opsz,wght@7..72,400&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ease:cubic-bezier(.22,.8,.2,1);
+  --poppins:'Poppins',system-ui,sans-serif;
+  --inter:'Inter',system-ui,sans-serif;
+  --text:rgba(255,255,255,.72);
+  --line:rgba(255,255,255,.1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:100px}
+html,body{overflow-x:clip}
+body{position:relative}
+body{font-family:var(--inter);color:#fff;-webkit-font-smoothing:antialiased;min-height:100vh;
+  background:linear-gradient(180deg,#000 0%,#000 55%,#04122c 80%,#08327a 100%);background-color:#000}
+a{color:inherit;text-decoration:none}
+img{display:block}
+:focus-visible{outline:2px solid #4a8dff;outline-offset:3px;border-radius:6px}
+
+.header-glow{position:absolute;left:50%;top:-338px;width:1354px;height:580px;transform:translateX(calc(-50% - 28px));pointer-events:none;opacity:.7}
+.header-glow img{position:absolute;top:-43.1%;right:-14.77%;bottom:-23.62%;left:-14.77%}
+
+/* same compact pill header as the home page */
+.header{position:fixed;z-index:50;left:50%;top:14px;transform:translateX(-50%);width:min(760px,100% - 24px);height:56px;padding:0 8px 0 20px;
+  display:flex;align-items:center;justify-content:space-between;border-radius:999px;
+  background:rgba(14,14,20,.72);border:1px solid rgba(255,255,255,.1);box-shadow:0 10px 40px rgba(0,0,0,.45);
+  -webkit-backdrop-filter:blur(16px) saturate(140%);backdrop-filter:blur(16px) saturate(140%)}
+.logo{display:flex;align-items:center;gap:8px;font:300 19px/1 var(--poppins)}
+.logo img{width:28px;height:25px}
+.nav{display:flex;gap:28px;font:400 15px/1 var(--poppins)}
+.nav a{opacity:.75;transition:opacity .2s}
+.nav a:hover{opacity:1}
+.btn{display:inline-flex;align-items:center;padding:6px 22px;border-radius:33px;background:#fff;color:#000;font:400 15px/27px var(--poppins);transition:background .2s}
+.btn:hover{background:#e9e9ee}
+
+/* page */
+.wrap{position:relative;width:min(1100px,100% - 40px);margin:0 auto;padding:170px 0 120px}
+.intro{max-width:720px}
+.eyebrow{font:400 14px/1 var(--poppins);letter-spacing:.7px;color:#bababa}
+h1{font:300 clamp(40px,6vw,64px)/1.1 var(--poppins);letter-spacing:-.04em;margin-top:18px}
+.lead{font:400 17px/1.7 var(--inter);color:var(--text);margin-top:22px}
+.meta{display:flex;flex-wrap:wrap;gap:8px;margin-top:28px}
+.meta span{font:500 13px/1 var(--inter);color:rgba(255,255,255,.8);padding:8px 12px;border-radius:999px;border:1px solid var(--line);background:rgba(255,255,255,.04)}
+
+.layout{display:grid;grid-template-columns:220px 1fr;gap:64px;margin-top:72px;align-items:start}
+.toc{position:sticky;top:110px;font:400 14px/1.4 var(--inter)}
+.toc p{font:600 12px/1 var(--inter);letter-spacing:.08em;text-transform:uppercase;color:rgba(255,255,255,.45);margin-bottom:14px}
+.toc ol{list-style:none;display:grid;gap:2px;border-left:1px solid var(--line)}
+.toc a{display:block;padding:6px 0 6px 16px;margin-left:-1px;border-left:1px solid transparent;color:rgba(255,255,255,.55);transition:color .2s,border-color .2s}
+.toc a:hover{color:#fff}
+.toc a.active{color:#fff;border-left-color:#fff}
+
+.doc{max-width:720px}
+.doc section{padding:36px 0;border-top:1px solid var(--line)}
+.doc section:first-child{border-top:0;padding-top:0}
+.doc h2{display:flex;gap:14px;align-items:baseline;font:400 24px/1.3 'Literata',Georgia,serif;letter-spacing:-.4px}
+.doc h2 span{font:500 13px/1 var(--inter);color:rgba(255,255,255,.4);min-width:22px}
+.doc p,.doc li{font:400 16px/1.75 var(--inter);color:var(--text)}
+.doc p{margin-top:14px}
+.doc ul{margin:14px 0 0 0;padding-left:20px;display:grid;gap:8px}
+.doc li::marker{color:rgba(255,255,255,.35)}
+.doc strong{color:#fff;font-weight:600}
+.doc code{font:500 14px/1 ui-monospace,Consolas,monospace;color:#fff;background:rgba(255,255,255,.08);padding:3px 6px;border-radius:6px}
+.doc a{color:#fff;text-decoration:underline;text-decoration-color:rgba(255,255,255,.35);text-underline-offset:3px}
+.doc a:hover{text-decoration-color:#fff}
+.note{margin-top:18px;padding:18px 20px;border-radius:16px;border:1px solid rgba(255,255,255,.12);background:linear-gradient(160deg,rgba(255,255,255,.08),rgba(255,255,255,.02));
+  -webkit-backdrop-filter:blur(20px);backdrop-filter:blur(20px)}
+.note p{margin:0;color:rgba(255,255,255,.85)}
+/* details the owner still has to fill in */
+.fill{color:#ffd27a;border-bottom:1px dashed rgba(255,210,122,.6)}
+
+.footer{border-top:1px solid var(--line)}
+.footer-row{width:min(1100px,100% - 40px);margin:0 auto;padding:28px 0;display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:24px;font:400 14px/20px var(--poppins)}
+.footer-row .copy{justify-self:start;color:rgba(255,255,255,.85)}
+.legal{display:flex;flex-wrap:wrap;justify-content:center;gap:8px 28px}
+.legal a{color:rgba(255,255,255,.75);transition:color .2s}
+.legal a:hover,.legal a[aria-current]{color:#fff}
+.socials{justify-self:end;display:flex;align-items:center;gap:6px;margin-right:-8px}
+.socials a{display:grid;place-items:center;width:32px;height:32px;border-radius:50%;opacity:.85;transition:opacity .2s,background .2s}
+.socials a:hover{opacity:1;background:rgba(255,255,255,.12)}
+
+/* entrance */
+.rise{opacity:0;transform:translateY(20px);animation:rise .9s var(--ease) forwards;animation-delay:var(--d,0s)}
+@keyframes rise{to{opacity:1;transform:none}}
+
+@media (max-width:900px){
+  .layout{grid-template-columns:1fr;gap:40px;margin-top:48px}
+  .toc{position:static}
+  .toc ol{grid-template-columns:1fr 1fr;border-left:0;gap:0 16px}
+  .toc a{padding-left:0;border-left:0}
+  .footer-row{grid-template-columns:1fr;justify-items:center;text-align:center;gap:12px}
+  .footer-row .copy,.socials{justify-self:center;margin-right:0}
+}
+@media (max-width:700px){
+  .nav{display:none}
+  .header{top:10px;height:52px;padding:0 6px 0 16px}
+  .wrap{padding-top:130px}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .rise{opacity:1;transform:none;animation:none}
+}
+</style>
+</head>
+<body>
+<div class="header-glow" aria-hidden="true"><img src="img/header-glow.svg" alt=""></div>
+
+<header class="header">
+  <a href="index.html" class="logo" aria-label="RelayPC home"><img src="img/logo.svg" alt="">RelayPC</a>
+  <nav class="nav" aria-label="Main">
+    <a href="index.html#about">About</a>
+    <a href="index.html#features">Features</a>
+  </nav>
+  <a href="index.html#download" class="btn">Download</a>
+</header>
+
+<main class="wrap">
+  <div class="intro">
+    <p class="eyebrow rise">Legal</p>
+    <h1 class="rise" style="--d:.08s">Terms &amp; Conditions</h1>
+    <p class="lead rise" style="--d:.16s">These terms apply when you download or use RelayPC. RelayPC makes real changes to your PC, such as deleting files, uninstalling apps and updating drivers, so please read them before you start.</p>
+    <div class="meta rise" style="--d:.24s">
+      <span>Last updated 15 December 2026</span>
+      <span>Applies to all versions of RelayPC</span>
+    </div>
+  </div>
+
+  <div class="layout rise" style="--d:.32s">
+    <nav class="toc" aria-label="On this page">
+      <p>On this page</p>
+      <ol>
+        <li><a href="#agreement">Agreement</a></li>
+        <li><a href="#licence">Your licence</a></li>
+        <li><a href="#changes">Changes to your PC</a></li>
+        <li><a href="#benchmarks">Benchmarks</a></li>
+        <li><a href="#third-party">Third-party software</a></li>
+        <li><a href="#data">Your data</a></li>
+        <li><a href="#updates">Updates</a></li>
+        <li><a href="#warranty">No warranty</a></li>
+        <li><a href="#liability">Liability</a></li>
+        <li><a href="#ending">Ending these terms</a></li>
+        <li><a href="#law">Governing law</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ol>
+    </nav>
+
+    <article class="doc">
+      <section id="agreement">
+        <h2><span>01</span>Agreement</h2>
+        <p>RelayPC is made by HSC Limited ("we", "us"). By downloading, installing or using RelayPC, you agree to these terms. If you don't agree, don't use RelayPC.</p>
+        <p>If you use RelayPC for an organisation, you confirm that you can accept these terms for it.</p>
+      </section>
+
+      <section id="licence">
+        <h2><span>02</span>Your licence</h2>
+        <p>We give you a personal, non-exclusive, non-transferable licence to use RelayPC on Windows 11 PCs that you own or are allowed to manage. RelayPC is still ours. You get the right to use it, not ownership of it.</p>
+        <p>You may not:</p>
+        <ul>
+          <li>sell, rent or redistribute RelayPC, or offer it as a paid service, without our written permission;</li>
+          <li>remove or change any copyright notices;</li>
+          <li>use RelayPC on a computer, drive, network or router you aren't allowed to change;</li>
+          <li>use RelayPC to break the law or to harm other people's devices or data.</li>
+        </ul>
+      </section>
+
+      <section id="changes">
+        <h2><span>03</span>Changes RelayPC makes to your PC</h2>
+        <p>Many RelayPC tools change your system when you ask them to. You decide when to run them, and you're responsible for checking what you've selected first. For example:</p>
+        <ul>
+          <li><strong>Free up space</strong> deletes temporary files, caches and the files you pick, and <strong>Apps you don't use</strong> runs uninstallers and removes leftover files and registry values.</li>
+          <li><strong>Startup apps</strong> turns apps on or off at sign-in.</li>
+          <li><strong>Drivers</strong> installs updates from Windows Update and can reinstall devices.</li>
+          <li><strong>Windows USB</strong> <strong>erases the whole USB drive</strong> you choose before it builds a Windows 11 installer.</li>
+          <li><strong>Fix-it wizards</strong>, <strong>Security check</strong> and game profiles change Windows, Microsoft Defender or driver settings.</li>
+          <li>Router controls can block or restore a device's internet access on compatible routers.</li>
+        </ul>
+        <div class="note"><p><strong>Back up anything important first.</strong> Turn on <strong>Safety Net</strong> to have RelayPC create a System Restore point before it changes Windows and send deleted large files to the Recycle Bin. Even so, some changes can't be undone, such as erasing a USB drive or permanently deleting files.</p></div>
+      </section>
+
+      <section id="benchmarks">
+        <h2><span>04</span>Benchmarks and stress tests</h2>
+        <p>Benchmarks, CPU and GPU stress tests and disk speed tests push your hardware hard. They can raise temperatures, make fans loud, trigger your PC's own thermal protection and drain a laptop battery. Disk tests write real data to the drive, which adds a small amount of wear.</p>
+        <p>Don't run these tests on hardware that is overheating, overclocked beyond its limits or already failing. Benchmark results are measurements of your PC at that moment, not guarantees of performance.</p>
+      </section>
+
+      <section id="third-party">
+        <h2><span>05</span>Third-party software and services</h2>
+        <p>Some features use software or services that we don't own or control. Their own terms and licences apply, and we aren't responsible for them. These include:</p>
+        <ul>
+          <li>apps you install or update with <strong>Install essentials</strong>, which come straight from each publisher through Windows Package Manager (winget);</li>
+          <li>Windows Update, Microsoft Defender and the Windows 11 download from Microsoft's media catalog;</li>
+          <li>NVIDIA drivers, LibreHardwareMonitor, Fan Control and supported router software;</li>
+          <li>the Cloudflare speed test, which opens in your web browser.</li>
+        </ul>
+        <p>RelayPC uses icons from <a href="https://lucide.dev" rel="noopener">Lucide</a> under the ISC licence.</p>
+      </section>
+
+      <section id="data">
+        <h2><span>06</span>Your data</h2>
+        <p>RelayPC doesn't need an account. Your settings, benchmark results and history are saved on your PC in <code>%LOCALAPPDATA%\RelayPC</code>, and system reports are saved where you choose. Router passwords you enter are only kept in memory while that screen is open.</p>
+        <p>Features that download apps, drivers or Windows connect to those providers, who handle the request under their own privacy policies. Our <a href="privacy.html">Privacy Policy</a> has the full details.</p>
+      </section>
+
+      <section id="updates">
+        <h2><span>07</span>Updates and availability</h2>
+        <p>We may release updates that add, change or remove features. We don't promise that RelayPC will always be available, work on every PC or keep a particular feature. Some hardware, drives and drivers don't report all the information RelayPC shows.</p>
+      </section>
+
+      <section id="warranty">
+        <h2><span>08</span>No warranty</h2>
+        <p>RelayPC is provided "as is" and "as available". As far as the law allows, we make no warranties of any kind, including that it will be error-free, fit for a particular purpose, or that it will fix a specific problem.</p>
+      </section>
+
+      <section id="liability">
+        <h2><span>09</span>Limitation of liability</h2>
+        <p>As far as the law allows, we aren't liable for any loss of data, files, apps, settings, hardware, income or time, or for any indirect or consequential loss, that comes from using or being unable to use RelayPC. This includes changes you choose to make with it.</p>
+        <p>Nothing in these terms limits rights you have under consumer law that can't be excluded.</p>
+      </section>
+
+      <section id="ending">
+        <h2><span>10</span>Ending these terms and changes to them</h2>
+        <p>You can stop using RelayPC at any time. Uninstall it from <strong>Settings &gt; Apps</strong> if you used the installer, or delete its folder if you used the portable ZIP, then delete its data folder. Your licence ends automatically if you break these terms.</p>
+        <p>We may update these terms. When we do, we'll change the date at the top of this page. If you keep using RelayPC after that, you accept the new terms.</p>
+      </section>
+
+      <section id="law">
+        <h2><span>11</span>Governing law</h2>
+        <p>These terms are governed by the laws of <span class="fill">[your country or state]</span>. Any dispute will be handled by the courts there, unless your local consumer law says otherwise.</p>
+      </section>
+
+      <section id="contact">
+        <h2><span>12</span>Contact</h2>
+        <p>Questions about these terms? Email us at <span class="fill">[your support email]</span>.</p>
+      </section>
+    </article>
+  </div>
+</main>
+
+<footer class="footer">
+  <div class="footer-row">
+    <p class="copy">© Copyright 2026 RelayPC. All rights reserved.</p>
+    <nav class="legal" aria-label="Legal">
+      <a href="terms.html" aria-current="page">Terms &amp; Conditions</a>
+      <a href="privacy.html">Privacy Policy</a>
+    </nav>
+    <div class="socials">
+      <!-- TODO: add your real social profile links -->
+      <a href="#" aria-label="Behance"><img src="img/social-behance.svg" alt="" style="width:19.2px;height:12px"></a>
+      <a href="#" aria-label="Instagram"><img src="img/social-2.svg" alt="" style="width:14px;height:14px"></a>
+      <a href="#" aria-label="LinkedIn"><img src="img/social-1.svg" alt="" style="width:14px;height:14px"></a>
+    </div>
+  </div>
+</footer>
+
+<script>
+/* Highlight the section you're reading in the contents list */
+(() => {
+  const links = [...document.querySelectorAll('.toc a')];
+  const byId = new Map(links.map(a => [a.getAttribute('href').slice(1), a]));
+  const io = new IntersectionObserver(es => es.forEach(e => {
+    if (!e.isIntersecting) return;
+    links.forEach(a => a.classList.remove('active'));
+    byId.get(e.target.id)?.classList.add('active');
+  }), { rootMargin: '-30% 0px -60% 0px' });
+  document.querySelectorAll('.doc section').forEach(s => io.observe(s));
+})();
+</script>
+</body>
+</html>

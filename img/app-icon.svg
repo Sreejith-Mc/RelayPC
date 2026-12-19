@@ -1,0 +1,18 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="36" height="36" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="relay-pc-app-icon 1" clip-path="url(#clip0_0_124)">
+<path id="Vector" d="M27.5625 0H8.4375C3.7776 0 0 3.7776 0 8.4375V27.5625C0 32.2224 3.7776 36 8.4375 36H27.5625C32.2224 36 36 32.2224 36 27.5625V8.4375C36 3.7776 32.2224 0 27.5625 0Z" fill="white"/>
+<g id="Group">
+<path id="Vector_2" d="M24.3 10.0688H11.7C9.9603 10.0688 8.55 11.4791 8.55 13.2188V20.3062C8.55 22.0459 9.9603 23.4563 11.7 23.4563H24.3C26.0397 23.4563 27.45 22.0459 27.45 20.3062V13.2188C27.45 11.4791 26.0397 10.0688 24.3 10.0688Z" fill="#2F6BFF"/>
+<path id="Vector_3" d="M20.3625 25.425H15.6375C15.2026 25.425 14.85 25.7776 14.85 26.2125C14.85 26.6474 15.2026 27 15.6375 27H20.3625C20.7974 27 21.15 26.6474 21.15 26.2125C21.15 25.7776 20.7974 25.425 20.3625 25.425Z" fill="#2F6BFF"/>
+<g id="Group_2">
+<path id="Vector_4" d="M13.275 14.4H22.725M20.7563 16.3688L22.725 14.4L20.7563 12.4313" stroke-width="1.4175" stroke-linecap="round" stroke-linejoin="round" stroke="white"/>
+<path id="Vector_5" d="M22.725 19.125H13.275M15.2437 21.0938L13.275 19.125L15.2437 17.1563" stroke-width="1.4175" stroke-linecap="round" stroke-linejoin="round" stroke="white"/>
+</g>
+</g>
+</g>
+<defs>
+<clipPath id="clip0_0_124">
+<rect width="36" height="36" fill="white"/>
+</clipPath>
+</defs>
+</svg>
