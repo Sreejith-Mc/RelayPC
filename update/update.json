@@ -1,0 +1,13 @@
+{
+    "version":  "0.9.25",
+    "setup":  "RelayPC-Setup-0.9.25.exe",
+    "sha256":  "aeb110d76b16a9a9dffca85188ee98b05ad4ae0d8fd3d6636f7a18bab5ac6015",
+    "size":  1779712,
+    "page":  "https://github.com/Sreejith-Mc/RelayPC/releases/latest",
+    "notes":  "Updates now get through on networks that block GitHub downloads: Relay tries backup servers for the check and the download.",
+    "signature":  "epoQ96JolmDGHVdrGyyh8991X3ONw6sLdbTYfR/OFqiVap6y1dkVjeqBMTNMxwZyX1kzRa7jZZon9X9NWdJ/kTRPjlTRPFfWvtckzXlpOXoq2paW/BIlbaSw47VSIdVoTdvssnuAQOZdZMpvDTSVpCLaCCV/pJv+IRtvbb+7YazljuBqRJEANHIzpDSHZdQ6VDYrBQQF4oh7YpdUYZkrWFj+ZgzWmWrV6CSCrYw91VX7BgfRhpUQMpyaSVsB3pE6nGJn7otOk7coyRjn+fZELFlsVfjwIYdeYpELg4OTTH7CYJzmdy852Hn+YEXPi7tC/k15uzslkmo3dn1oHDDdfC+/8qjQGmDzbuBe7V7aaR/9mGzGIYcw251F58N6Df7jNsnIae5vZQNWsnQoHqpyfnSQGfGB8IwwLCSSJKzTM1nBW3FawZsKC+nvxiPS3c8jObOXYkl63dZCXPEMwkgwKoEZ7pWpKbR1HJI3V0JUHoVLKE+2GWctIFas42siAgKD",
+    "portable":  "RelayPC-Portable-0.9.25.zip",
+    "portableSha256":  "82171cf3396b6f1ee4d8aff46ac4fb68c097ae464bb02fd47c938ae0bf11190f",
+    "portableSize":  926421,
+    "portableSignature":  "QE9xY8ztvp904hI73dGE1NynNlbXYcBUYmYjeI2CCO97nqS+7qZi0sl4TbUDUP5q6cwRL30jKnodyZOZBKEPYKE3wo3lpOoIQZ7rTUIVJFjJAszz70G6N9d+ciu/6BWxYQnOhQUbGMowOE9M3H6Dj/yj0zbxfJbmarKBdN3Y+wbokl6QvcGGw3/0od7YNeOQVyKdttqQ5u7ZsVc/vwP77ZTjkj2Rcv8naUbVH/PTeWnLUW9M5R9Uef6t5BrgKCMK+Aj5+lp6DQwT+W86QCwqQs2xld3OPAP3qDAHlBh1yTQJWFsE6UmYyC/EUsHPtWrzEZ7ICj/jpYtkbYvt8+zG8KroQsrA3eTS9YSVjlYjjlXs1q9LZ+EjCKNFwu7HPqSbN1Jm/l//PywaLdPt5dO++rQKFUe6knqvdRRtyTfVva7UHFKvU8pfXfqAM2U6qnUssqPv7271eqmgZIOPGMMup6sYMN2ZAqzRONznogh43Pj6CCW4btPC2d3jBymVhR6K"
+}
