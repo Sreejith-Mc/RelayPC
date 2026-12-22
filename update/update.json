@@ -1,13 +1,13 @@
 {
-    "version":  "0.9.26",
-    "setup":  "RelayPC-Setup-0.9.26.exe",
-    "sha256":  "0349d555c0ddbbd8ca1e114d1341ae6d86c23ebd436e1a173bcd06aaba818780",
-    "size":  1783296,
+    "version":  "0.9.27",
+    "setup":  "RelayPC-Setup-0.9.27.exe",
+    "sha256":  "7eeda6f5179497d7b08cac517096afb1a5476d94c69807fe27e67f06949bfb85",
+    "size":  1845760,
     "page":  "https://github.com/Sreejith-Mc/RelayPC/releases/latest",
-    "notes":  "Fixed: cleaning only .exe files from Downloads now removes the ticked files, and Relay tells you about any file it could not remove.",
-    "signature":  "r8lc/t1J0AVBJGVnsWwvWoJ28soW+IxoN/LdrH08fSIzyemvtNxB9IFpX/cFniEwJ12F2hW6UmovtLSry6knvZFBLqJhaPD2VYBuvPh5NH/nMHC4oD61Vg46tTykwCCq5HCuoNU9UIGaL92iisySUYeGFkFM2z6CA1P0RijfjBLWv45V9Y0zg4ZYTTpEqY8u9BJdqVx79VIHVd3N/ULQbCntmnARkgd0xck60jAK6mabUVgdpSgw2Sww6tcQaRsYlaekD7FzVMqDT9f7MezTlsQVYY9i5hbKP9JdT6/JIaPSBzcZB6Wxrd7Z0n1r23caNCh788hTyMVt4UgOpacCm35HD/SK8nJMDXmBkLO6Xyat5luaVn0rmDCBVjrhln3eAKXKhKiDfeil6IKxhgo5TY4L7hdGMFlrPxEIF5Tt8I8xiPVrA4EG3qi6ANFmqUdBKGKKIbbYmhp2Bn0MCvYn/3fiG9vi566Cij3kEHouP/yWpqrlKU/3ug/L3xqYGKWh",
-    "portable":  "RelayPC-Portable-0.9.26.zip",
-    "portableSha256":  "4ec8a9ff1764b286b565eec1f16d1237e953da33ebf9051927d51a4d8f780656",
-    "portableSize":  927413,
-    "portableSignature":  "hDzU1ifdXcMgMsIE0bUv+lBi6StpS78jqmwbChT+BTRXPlZiMNwsANPgOqN6P/Y2q8IQwz3hP9jkWKq9AC44be6U10iuzNKwvGE9Dq9P/PMpbyBI0ATiPyPePTTjzKz3NcA3VW1e7JM8oXA9kmWfoG9kAcUf+NLa/EJZnfp4Wth686Jf4hdeVRRNYN3yj/v9C/hN8dsdvAyHNq5RAkqE468nh1LdNxeMUHK1PGRHPIfq6eq6U4DCkWbPYgZpxcYdOzpV7FFVtfbPsoxvJzXbGjPNqcZQ/VVcFb3J/9hbc0aVwvrnqSjj9qwT5rGejgB5TfYJV21hrb/Pl6iO1tRiOW063Ehd/ZZk1rTPPwdd3Nc5RGXWnrHR12MChsxnAnBz4t594BOo6smAp6o/+t9Z6oGvYf5ypM/CmWNzCxNQWuF+0GJG4p537u2pc4XioV5QSgo5wl1zHgZ1F8pPQxxkwUaLJvbYApq+l2rMUUSDqWkC8JJpQ4ixBFISAtB9Ny/v"
+    "notes":  "New: GPU overclock (Tools \u003e Overclock) for NVIDIA cards, with a warning before anything changes, safe limits, a consent record, and automatic reset to stock if the card gets too hot.",
+    "signature":  "K0C9UMrlL9FuYJM9DbcijG4RsBraa9EpwnROx/tquAgCHfNmx08Au7MkerZD8JtPDvU5TPL6yY1vufe6DH8HsBPOsVguIQzITEVaOvAs3Cjm47NoTRMHz6RA5g5YOixR0c5Q4BpSD2s2gnP/m5wvIyzkWHuQr4qCvCWMLbBdGf9YSY9PhdThUv9Ai3zEJMTdTqnNTDlCbfdpodxt3VmTK6FE4w4YWAyDnoiChw9thsjalZlfJDz/ww6+DsiXiFBT6np4OlEirdOILcUzLUNU1YfbeFQgG6p+5fq+EC8B7AHmiOLba3iIwaylKlO5BQjZpyI39dyViW7OPvuKhZtsg8TAFtpb9patj7DuJEEOVwCSVvzGUe3V98Gh0NjpRxnmymiLey9trSjhek77VBcCUn67lRZt452+Xfh7t0XUmjAtS+sstGBHGxrvU4dSjnqQy6aGzLzJioeoYw8hflxKDtjkN8CqftVkn45ltxErFJSvdOk7qid9N16snyzp8xz1",
+    "portable":  "RelayPC-Portable-0.9.27.zip",
+    "portableSha256":  "ab1cc36e86e08bb1f580d4f576986892d6594aa47748849a9f63fdcc90133734",
+    "portableSize":  949138,
+    "portableSignature":  "nN9VRP/SaqAaQrILqzO8QVkNYmekYAWJGsIfRFNhDZJqjzQY9M9btI8SK6vewY6NXdTMHaCrIU+1WQ8+zSPeXocxSVl1f1NeiEV6FKmfkIu9K/Wk9slsvkhV+fEVvOMEvABF0QhLvV7uMFEHr5D2IsAkgJwtSkXsqBxd3EO+wZ6eQHdiZxTVq2HNQwj7I31oeZyFxFT4T0R+ktoOLSV6iIb0AOwY8xg7gBOnN05NCkijJL5JC/1K35TEWqt184biRKc1nrbvIkkNUaQ9ufLTyg1RpfthtBv8DipVClNK61FBB/MDCbcHz4nZ1uVadi8N/ULKXg7p435+H47VAqQFpxL/ISogQdsL1b6/Q04dbwYLLr8j3LaSjBxlmKtQWmvqovNw+EbQM6MvlvX5G3tVqTgj9QAtdqAfCDZPsqPDcTPIsWoSfLddXjn46qBfm8OqCj6MxqtDwTADE3jTYkBeP4LEzP6nPzvQ1wzr469UuKGiApwKNcPGDwVxDHiBfuo6"
 }
