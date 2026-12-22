@@ -1,13 +1,13 @@
 {
     "version":  "0.9.27",
     "setup":  "RelayPC-Setup-0.9.27.exe",
-    "sha256":  "7eeda6f5179497d7b08cac517096afb1a5476d94c69807fe27e67f06949bfb85",
-    "size":  1845760,
+    "sha256":  "f8bfd6ac735ddb6aad14a9f985b8dc1ea44a785f254a8c814fa568a025c71d25",
+    "size":  1846272,
     "page":  "https://github.com/Sreejith-Mc/RelayPC/releases/latest",
     "notes":  "New: GPU overclock (Tools \u003e Overclock) for NVIDIA cards, with a warning before anything changes, safe limits, a consent record, and automatic reset to stock if the card gets too hot.",
-    "signature":  "K0C9UMrlL9FuYJM9DbcijG4RsBraa9EpwnROx/tquAgCHfNmx08Au7MkerZD8JtPDvU5TPL6yY1vufe6DH8HsBPOsVguIQzITEVaOvAs3Cjm47NoTRMHz6RA5g5YOixR0c5Q4BpSD2s2gnP/m5wvIyzkWHuQr4qCvCWMLbBdGf9YSY9PhdThUv9Ai3zEJMTdTqnNTDlCbfdpodxt3VmTK6FE4w4YWAyDnoiChw9thsjalZlfJDz/ww6+DsiXiFBT6np4OlEirdOILcUzLUNU1YfbeFQgG6p+5fq+EC8B7AHmiOLba3iIwaylKlO5BQjZpyI39dyViW7OPvuKhZtsg8TAFtpb9patj7DuJEEOVwCSVvzGUe3V98Gh0NjpRxnmymiLey9trSjhek77VBcCUn67lRZt452+Xfh7t0XUmjAtS+sstGBHGxrvU4dSjnqQy6aGzLzJioeoYw8hflxKDtjkN8CqftVkn45ltxErFJSvdOk7qid9N16snyzp8xz1",
+    "signature":  "Q6W7tZesytcuPUVldC4PIl+mLdpyvW5SUnk4ezGXy2tayjhprU9QLX7dKcNs0hcmYZDYMDcZzTDW37jWvTfJ2/EG/5UmYl7HMHxjU1GKm2cPoUix1OU/H8KBomWHYINVkxgX+wfL8CVN8DwHW8a1oi5LzBIyzvs3U4oWTsP+bK1X+PkLjp+1AxxYyqsiJnRcJ9+R1zmFKujcrlSkGiX2qDNht60PVpFsePcAVbS74BbfuDE7/B1E0GhLUwGkboGBJMPdmZ+FZMJI2ZiD63vOb4+LztiCNDge53NQrI/pRf8xG2laNViE4xL8XYQS4N9HH1q/82bVmRYUpy0ufZOYuJl7qqcJC+lJLI2JXV7QE98w0be/ldV9tNaRQznWq4TxPVLuhyxOlM95zxyZ333W0cF5NG4SrsozUCXq/PvX6//q66A3JAt/D92XKzK7IHCduSURn9YnkHYje/VtxZbKBwGo45NF7+nKV0VwbT7Y25rfU8DTr3g116mjzQNox5BE",
     "portable":  "RelayPC-Portable-0.9.27.zip",
-    "portableSha256":  "ab1cc36e86e08bb1f580d4f576986892d6594aa47748849a9f63fdcc90133734",
-    "portableSize":  949138,
-    "portableSignature":  "nN9VRP/SaqAaQrILqzO8QVkNYmekYAWJGsIfRFNhDZJqjzQY9M9btI8SK6vewY6NXdTMHaCrIU+1WQ8+zSPeXocxSVl1f1NeiEV6FKmfkIu9K/Wk9slsvkhV+fEVvOMEvABF0QhLvV7uMFEHr5D2IsAkgJwtSkXsqBxd3EO+wZ6eQHdiZxTVq2HNQwj7I31oeZyFxFT4T0R+ktoOLSV6iIb0AOwY8xg7gBOnN05NCkijJL5JC/1K35TEWqt184biRKc1nrbvIkkNUaQ9ufLTyg1RpfthtBv8DipVClNK61FBB/MDCbcHz4nZ1uVadi8N/ULKXg7p435+H47VAqQFpxL/ISogQdsL1b6/Q04dbwYLLr8j3LaSjBxlmKtQWmvqovNw+EbQM6MvlvX5G3tVqTgj9QAtdqAfCDZPsqPDcTPIsWoSfLddXjn46qBfm8OqCj6MxqtDwTADE3jTYkBeP4LEzP6nPzvQ1wzr469UuKGiApwKNcPGDwVxDHiBfuo6"
+    "portableSha256":  "ab7a31dea3a15d182716a1a0d4d1d063d7116e991cab61e318d84ec8f39d0520",
+    "portableSize":  949381,
+    "portableSignature":  "yZooy2emcq59TLVOTDFK8+x3jC+4u9mq8KqQPMdMbUaPJKyeZ4JgXnKOSQ711Q61wDuOrHm0xfBPSUOQJptzzcVL30G8CGNGxFVz5LZEOI8hhXaAxipcudtifTdXjmNVUxaSpfoBSTNQEBMrND4KBIUEnZPN2PGSOcJ9WwYpEYoMwYMzhiGNnR39tkN3i9PCaJUeGxlv7CGyXIVU5voPuS3jNILfAFSeAgyxmaJUa5xQIK83gVHAiJbFZBpEV0x0iXbc9Rw0aQbR+23luJ4SrsyvteveUvVu9AMLPANAKYFigtElXgwfLZGbWVsGsjeqq938DlrQHP6O/6fZ3OHVDYqRw8o0L2mlgiU71B21W+Gf2GF7lFAOrZ6SvnFgbMMjfI7li/rCY7X4v4wKKvWtKn9D5n+9+1NBkKdil3LhO2Y5Dw9Yb919zOGiZTQ090aYjV62nU3w36rwHdjTuhtyp43UQfM7fPaeiQZAk+oPNuFzSte17k1kxWiXTSU6n4X8"
 }
